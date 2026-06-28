@@ -1,0 +1,34 @@
+Riya Gohel
+Ahmedabad, India   ·   +91 9328860735   ·   gohelriya0806@gmail.com
+
+PROFILE
+
+Final-year B.Sc IT student with hands-on experience building web applications and working with AI tools daily. Comfortable using ChatGPT, Claude, and Cursor to solve real problems and familiar with where AI outputs go wrong and need correction. Good written communication, strong attention to detail, and able to work independently on loosely defined tasks.
+
+SKILLS
+
+AI Tools   ChatGPT, Claude, Cursor, GitHub Copilot, prompt engineering, AI output evaluation
+Technical   HTML, CSS, JavaScript, React, Python, SQL, Git, Figma
+General   Written communication, structured observation, attention to detail, independent work, remote collaboration
+
+PROJECTS
+
+Cheque Printing Utility   Python
+•	Built a working automation tool for a family business to generate formatted, print-ready cheque layouts from user input.
+•	Used ChatGPT to build the entire tool through prompt engineering. Reviewed and verified every output before use rather than accepting it blindly.
+•	Delivered a functional tool in around 8 hours with no prior knowledge of the problem domain.
+Veloura   React / GSAP / Supabase
+•	Built a fashion e-commerce interface with authentication, cart logic, and motion design using React and Supabase.
+•	Used Claude and GitHub Copilot throughout the build. Learned firsthand that AI-generated code needs careful verification after an agent introduced breaking errors into a near-complete project.
+•	Handled the full project from design to deployment independently.
+QR / Barcode Generator   React / JavaScript
+•	Built a web tool that generates QR codes and barcodes from user input with dynamic output rendering.
+•	Focused on keeping the interface simple and the workflow frictionless.
+RSV Industries Website   HTML / CSS / JS
+•	Designed and built the frontend for an industrial client portal with a focus on clarity and usability.
+•	Worked alongside an external backend team, handling all frontend implementation independently.
+
+EDUCATION
+
+B.Sc IT (Software Development)
+Centre for Professional Courses, Gujarat University   |   2023 - 2026
